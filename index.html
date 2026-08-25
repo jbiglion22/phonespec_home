@@ -1,1 +1,157 @@
-phonespec app homepage
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>폰 스펙 비교 앱</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap');
+
+:root{
+  --bg:#EEF1F4;
+  --surface:#FFFFFF;
+  --line:#D7DCE2;
+  --ink:#12181F;
+  --ink-dim:#5B6472;
+  --accent:#0E7C86;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'IBM Plex Sans KR',sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.mono{font-family:'IBM Plex Mono',monospace;}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 24px;}
+
+/* header */
+header{border-bottom:1px solid var(--line);}
+nav{display:flex;align-items:center;justify-content:space-between;padding:20px 0;}
+.logo{font-weight:700;font-size:16px;}
+.navcta{
+  font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:600;
+  color:#fff;background:var(--ink);padding:9px 16px;border-radius:6px;text-decoration:none;
+}
+.navcta:hover{background:var(--accent);}
+
+/* hero */
+.hero{padding:80px 0 60px;text-align:center;}
+.hero .eyebrow{
+  font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--accent);
+  letter-spacing:.06em;margin-bottom:16px;
+}
+.hero h1{
+  font-weight:700;font-size:clamp(28px,5vw,40px);
+  line-height:1.35;letter-spacing:-0.02em;
+}
+.hero p{
+  margin:18px auto 0;font-size:16px;line-height:1.7;color:var(--ink-dim);max-width:440px;
+}
+.btn{
+  margin-top:30px;display:inline-block;
+  font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:14px;
+  padding:13px 26px;border-radius:6px;text-decoration:none;
+  background:var(--ink);color:#fff;
+}
+.btn:hover{background:var(--accent);}
+
+/* features */
+.section{padding:56px 0;border-top:1px solid var(--line);}
+.section h2{font-weight:700;font-size:22px;letter-spacing:-0.01em;margin-bottom:28px;}
+
+.feature-list{display:flex;flex-direction:column;}
+.feature{
+  display:grid;grid-template-columns:32px 1fr;gap:16px;
+  padding:18px 0;border-bottom:1px solid var(--line);
+}
+.feature:last-child{border-bottom:none;}
+.feature .n{font-family:'IBM Plex Mono',monospace;color:var(--accent);font-size:14px;padding-top:1px;}
+.feature h3{font-weight:600;font-size:15.5px;margin-bottom:4px;}
+.feature p{color:var(--ink-dim);font-size:14px;line-height:1.6;}
+
+/* fields */
+.fields{display:flex;flex-wrap:wrap;gap:10px;}
+.field{
+  font-family:'IBM Plex Mono',monospace;font-size:13px;
+  border:1px solid var(--line);background:var(--surface);
+  border-radius:6px;padding:8px 14px;color:var(--ink);
+}
+
+/* cta */
+.cta{padding:64px 0;text-align:center;border-top:1px solid var(--line);}
+.cta h2{font-weight:700;font-size:22px;margin-bottom:12px;}
+.cta p{color:var(--ink-dim);font-size:14.5px;margin-bottom:24px;}
+
+footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;}
+footer .copy{color:var(--ink-dim);font-size:12.5px;font-family:'IBM Plex Mono',monospace;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="logo">폰 스펙 비교 앱</div>
+      <a class="navcta" href="#download">앱 받기</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="eyebrow mono">ANDROID</div>
+    <h1>스마트폰 사양,<br>한눈에 비교하세요.</h1>
+    <p>CPU, RAM, 저장공간, 디스플레이, 배터리까지 — 원하는 모델을 검색해서 나란히 비교하고 즐겨찾기에 담아두세요.</p>
+    <a class="btn" href="#download">Google Play에서 받기</a>
+  </section>
+
+  <section class="section wrap">
+    <h2>주요 기능</h2>
+    <div class="feature-list">
+      <div class="feature">
+        <div class="n mono">01</div>
+        <div><h3>한눈 비교</h3><p>여러 스마트폰의 주요 사양을 한 화면에서 바로 비교할 수 있습니다.</p></div>
+      </div>
+      <div class="feature">
+        <div class="n mono">02</div>
+        <div><h3>빠른 검색</h3><p>모델명을 입력하면 원하는 스마트폰을 바로 찾을 수 있습니다.</p></div>
+      </div>
+      <div class="feature">
+        <div class="n mono">03</div>
+        <div><h3>즐겨찾기</h3><p>관심 있는 모델을 저장해두고 언제든 다시 비교할 수 있습니다.</p></div>
+      </div>
+      <div class="feature">
+        <div class="n mono">04</div>
+        <div><h3>간결한 화면</h3><p>불필요한 요소 없이 사양을 읽기 편하게 구성했습니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <h2>비교 항목</h2>
+    <div class="fields">
+      <span class="field">CPU</span>
+      <span class="field">RAM</span>
+      <span class="field">저장공간</span>
+      <span class="field">디스플레이</span>
+      <span class="field">배터리</span>
+    </div>
+  </section>
+
+  <section class="cta wrap" id="download">
+    <h2>지금 설치해 보세요</h2>
+    <p>회원가입 없이 바로 검색하고 비교할 수 있습니다.</p>
+    <a class="btn" href="#">Google Play에서 받기</a>
+  </section>
+</main>
+
+<footer>
+  <div class="copy">© 2026 폰 스펙 비교 앱</div>
+</footer>
+
+</body>
+</html>
